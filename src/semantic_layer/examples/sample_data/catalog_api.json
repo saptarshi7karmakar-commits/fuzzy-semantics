@@ -1,0 +1,48 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "library_inventory_service",
+    "version": "1.2.0",
+    "description": "Microservice for managing books, checkout operations, and loan returns"
+  },
+  "paths": {
+    "/api/v1/books": {
+      "get": {
+        "summary": "List all cataloged books with availability statuses",
+        "responses": {
+          "200": {
+            "description": "Array of book inventory records"
+          }
+        }
+      },
+      "post": {
+        "summary": "Register a new book inbound into the catalog",
+        "responses": {
+          "201": {
+            "description": "Book created successfully"
+          }
+        }
+      }
+    },
+    "/api/v1/loans": {
+      "post": {
+        "summary": "Process outbound checkout loan for a patron",
+        "responses": {
+          "201": {
+            "description": "Loan transaction recorded"
+          }
+        }
+      }
+    },
+    "/api/v1/patrons": {
+      "get": {
+        "summary": "Retrieve patron membership profiles and loan histories",
+        "responses": {
+          "200": {
+            "description": "Patron profile data"
+          }
+        }
+      }
+    }
+  }
+}

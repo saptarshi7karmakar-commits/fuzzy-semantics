@@ -1,0 +1,13 @@
+STANDARD OPERATING PROCEDURE: INVENTORY RECONCILIATION
+
+CHAPTER 1.0 PURPOSE AND SCOPE
+This procedure specifies the reconciliation guidelines for physical library circulation desks and digital ledgers.
+It governs operations across table books and table loans.
+
+CHAPTER 2.0 DAILY RECONCILIATION ROUTINE
+At 18:00 UTC daily, the automated agent workflow queries service library_inventory_service.
+Any loan discrepancies detected between digital borrow records and shelf inventory are flagged for supervisor audit.
+
+CHAPTER 3.0 DATA GOVERNANCE AND RETENTION
+Loan records must comply with privacy and PII protection policies.
+Patron details stored in table patrons must not be retained past the statutory expiration limit.
